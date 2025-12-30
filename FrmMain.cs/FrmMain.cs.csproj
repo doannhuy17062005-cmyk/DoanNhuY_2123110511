@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Article00\Article00.csproj" />
+    <ProjectReference Include="..\Article01\Article01.csproj" />
+    <ProjectReference Include="..\Article02\Article02.csproj" />
+    <ProjectReference Include="..\Article03\Article03.csproj" />
+    <ProjectReference Include="..\Article05\Article05.csproj" />
+    <ProjectReference Include="..\Article06\Article06.csproj" />
+    <ProjectReference Include="..\Article07\Article07.csproj" />
+    <ProjectReference Include="..\Article08\Article08.csproj" />
+    <ProjectReference Include="..\Article09\Article09.csproj" />
+    <ProjectReference Include="..\Article10\Article10.csproj" />
+    <ProjectReference Include="..\Article11\Article11.csproj" />
+    <ProjectReference Include="..\Article12\Article12.csproj" />
+    <ProjectReference Include="..\Article13\Article13.csproj" />
+    <ProjectReference Include="..\Article14\Article14.csproj" />
+    <ProjectReference Include="..\Article15\Article15.csproj" />
+    <ProjectReference Include="..\Article16\Article16.csproj" />
+    <ProjectReference Include="..\Article17\Article17.csproj" />
+    <ProjectReference Include="..\Article18\Article18.csproj" />
+    <ProjectReference Include="..\Article19\Article19.csproj" />
+    <ProjectReference Include="..\Article20\Article20.csproj" />
+    <ProjectReference Include="..\Article21\Article21.csproj" />
+    <ProjectReference Include="..\Article22\Article22.csproj" />
+    <ProjectReference Include="..\Article23\Article23.csproj" />
+    <ProjectReference Include="..\Article24\Article24.csproj" />
+    <ProjectReference Include="..\Article25\Article25.csproj" />
+  </ItemGroup>
+
+</Project>
